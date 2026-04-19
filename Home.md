@@ -16,6 +16,7 @@
 
 - [ ] Lander
   - [ ] Thrusting
+  - [ ] Static (animated?)
 - [ ] Crash (explosion?, debris?)
 - [ ] Landing pad (replace placeholder, add tower?)
 - [ ] Tiles (replace placeholder, variantions?)
