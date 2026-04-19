@@ -11,22 +11,22 @@
 - [x] Score tracking
 - [ ] More levels
 - [ ] Title
-- [ ] Tweak movement (maybe nerf everything? the original game is much slower)
+- [x] Tweak movement (maybe nerf everything? the original game is much slower)
 - [x] Rotate dish towards player when in range, spin/idle otherwise
 - [ ] Tweak scoring formula
 
 ## Art
 
-- [ ] Lander
+- [x] Lander
   - [x] Thrusting
   - [x] Static (animated?)
-  - [ ] Signal indicator (on ship or ui?)
+  - [x] Signal indicator (on ship or ui?)
 - [x] Crash (explosion?, debris?)
 - [x] Landing pad (replace placeholder, add tower?)
-- [ ] Tiles (replace placeholder, variantions?)
+- [x] Tiles (replace placeholder, varianions?)
 - [x] Background (dynamic?)
 - [x] Antenna tower + dish
-- [ ] Antenna range indicator (prettier)
+- [x] Antenna range indicator (prettier)
 
 ## Sounds
 
