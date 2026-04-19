@@ -28,10 +28,10 @@
 - [x] Antenna tower + dish
 - [ ] Antenna range indicator (prettier)
 
-## Sounds @adrian
+## Sounds
 
-- [ ] Crash
-- [ ] Thrust
-- [ ] No signal warning
+- [x] Crash
+- [x] Thrust
+- [x] No signal warning
 - [ ] Landed
 - [ ] Music
