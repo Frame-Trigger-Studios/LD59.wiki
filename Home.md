@@ -9,7 +9,7 @@
 - [x] Line of sight
 - [x] Lost signal impl
 - [x] Score tracking
-- [ ] More levels @adrian
+- [ ] More levels
 - [ ] Title
 - [ ] Tweak movement (maybe nerf everything? the original game is much slower)
 - [x] Rotate dish towards player when in range, spin/idle otherwise
@@ -28,7 +28,7 @@
 - [ ] Antenna tower + dish
 - [ ] Antenna range indicator (prettier)
 
-## Sounds
+## Sounds @adrian
 
 - [ ] Crash
 - [ ] Thrust
