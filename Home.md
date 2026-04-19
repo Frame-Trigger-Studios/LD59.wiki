@@ -2,16 +2,16 @@
 
 ## Mechanics
 
-- [ ] Antenna Placement
+- [x] Antenna Placement
 - [ ] Game state loop (restart, keeping antenna), state transitions
 - [x] Hitboxes for blocks
-- [ ] Line of sight
-- [ ] Lost signal impl
+- [x] Line of sight
+- [x] Lost signal impl
 - [ ] Score tracking
 - [ ] More levels
 - [ ] Title
 - [ ] Tweak movement (maybe nerf everything? the original game is much slower)
-- [ ] Rotate dish towards player when in range, spin/idle otherwise
+- [x] Rotate dish towards player when in range, spin/idle otherwise
 
 ## Art
 
