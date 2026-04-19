@@ -14,6 +14,7 @@
 - [x] Tweak movement (maybe nerf everything? the original game is much slower)
 - [x] Rotate dish towards player when in range, spin/idle otherwise
 - [ ] Tweak scoring formula
+- [ ] High score submit
 
 ## Art
 
@@ -27,6 +28,7 @@
 - [x] Background (dynamic?)
 - [x] Antenna tower + dish
 - [x] Antenna range indicator (prettier)
+- [ ] Proper UI
 
 ## Sounds
 
