@@ -11,7 +11,7 @@
 - [ ] More levels
 - [ ] Title
 - [ ] Tweak movement (maybe nerf everything? the original game is much slower)
-- [ ] Rotate tower towards player when in range, spin/idle otherwise
+- [ ] Rotate dish towards player when in range, spin/idle otherwise
 
 ## Art
 
