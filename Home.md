@@ -4,7 +4,7 @@
 
 - [x] Antenna Placement
 - [ ] Antenna range indicator
-- [ ] Game state loop (restart, keeping antenna), state transitions
+- [ ] Game state loop (restart, keeping antenna), state transitions @peter
 - [x] Hitboxes for blocks
 - [x] Line of sight
 - [x] Lost signal impl
