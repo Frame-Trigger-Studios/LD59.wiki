@@ -15,6 +15,7 @@
 - [x] Rotate dish towards player when in range, spin/idle otherwise
 - [ ] Tweak scoring formula
 - [ ] High score submit
+- [ ] Fade out music when out of antenna range
 
 ## Art
 
