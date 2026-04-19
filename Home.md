@@ -18,14 +18,14 @@
 ## Art
 
 - [ ] Lander
-  - [ ] Thrusting
-  - [ ] Static (animated?)
+  - [x] Thrusting
+  - [x] Static (animated?)
   - [ ] Signal indicator (on ship or ui?)
 - [ ] Crash (explosion?, debris?)
 - [ ] Landing pad (replace placeholder, add tower?)
 - [ ] Tiles (replace placeholder, variantions?)
-- [ ] Background (dynamic?)
-- [ ] Antenna tower + dish
+- [x] Background (dynamic?)
+- [x] Antenna tower + dish
 - [ ] Antenna range indicator (prettier)
 
 ## Sounds @adrian
