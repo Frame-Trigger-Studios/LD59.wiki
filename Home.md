@@ -21,8 +21,8 @@
   - [x] Thrusting
   - [x] Static (animated?)
   - [ ] Signal indicator (on ship or ui?)
-- [ ] Crash (explosion?, debris?)
-- [ ] Landing pad (replace placeholder, add tower?)
+- [x] Crash (explosion?, debris?)
+- [x] Landing pad (replace placeholder, add tower?)
 - [ ] Tiles (replace placeholder, variantions?)
 - [x] Background (dynamic?)
 - [x] Antenna tower + dish
