@@ -3,8 +3,8 @@
 ## Mechanics
 
 - [x] Antenna Placement
-- [ ] Antenna range indicator
-- [x] Game state loop (restart, keeping antenna), state transitions @peter
+- [x] Antenna range indicator
+- [x] Game state loop (restart, keeping antenna), state transitions
 - [x] Hitboxes for blocks
 - [x] Line of sight
 - [x] Lost signal impl
@@ -25,6 +25,7 @@
 - [ ] Tiles (replace placeholder, variantions?)
 - [ ] Background (dynamic?)
 - [ ] Antenna tower + dish
+- [ ] Antenna range indicator (prettier)
 
 ## Sounds
 
