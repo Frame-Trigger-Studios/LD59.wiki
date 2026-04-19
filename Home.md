@@ -8,11 +8,12 @@
 - [x] Hitboxes for blocks
 - [x] Line of sight
 - [x] Lost signal impl
-- [ ] Score tracking
-- [ ] More levels
+- [x] Score tracking
+- [ ] More levels @adrian
 - [ ] Title
 - [ ] Tweak movement (maybe nerf everything? the original game is much slower)
 - [x] Rotate dish towards player when in range, spin/idle otherwise
+- [ ] Tweak scoring formula
 
 ## Art
 
