@@ -16,7 +16,7 @@
 - [x] Tweak scoring formula
 - [x] High score submit
 - [x] Fade out music when out of antenna range
-- [ ] Antenna top should render above solid layer (outline should be behind though)
+- [x] Antenna top should render above solid layer (outline should be behind though)
 
 ## Art
 
