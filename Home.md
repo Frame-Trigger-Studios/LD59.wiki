@@ -25,12 +25,12 @@
   - [x] Static (animated?)
   - [x] Signal indicator (on ship or ui?)
 - [x] Crash (explosion?, debris?)
-- [ ] Landing pad (replace placeholder, add tower?)
+- [x] Landing pad (replace placeholder, add tower?)
 - [x] Tiles (replace placeholder, varianions?)
 - [x] Background (dynamic?)
 - [x] Antenna tower + dish
 - [x] Antenna range indicator (prettier)
-- [ ] Proper UI
+- [x] Proper UI
 
 ## Sounds
 
