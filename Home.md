@@ -9,13 +9,13 @@
 - [x] Line of sight
 - [x] Lost signal impl
 - [x] Score tracking
-- [ ] Title
-- [ ] ~~More levels~~
+- [x] Title
+- [x] ~~More levels~~
 - [x] Tweak movement (maybe nerf everything? the original game is much slower)
 - [x] Rotate dish towards player when in range, spin/idle otherwise
 - [x] Tweak scoring formula
 - [x] High score submit
-- [ ] Fade out music when out of antenna range
+- [x] Fade out music when out of antenna range
 - [ ] Antenna top should render above solid layer (outline should be behind though)
 
 ## Art
