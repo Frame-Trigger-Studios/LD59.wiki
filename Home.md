@@ -25,7 +25,7 @@
   - [x] Static (animated?)
   - [x] Signal indicator (on ship or ui?)
 - [x] Crash (explosion?, debris?)
-- [x] Landing pad (replace placeholder, add tower?)
+- [ ] Landing pad (replace placeholder, add tower?)
 - [x] Tiles (replace placeholder, varianions?)
 - [x] Background (dynamic?)
 - [x] Antenna tower + dish
