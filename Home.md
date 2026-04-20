@@ -10,6 +10,7 @@
 - [x] Lost signal impl
 - [x] Score tracking
 - [ ] Title
+- [ ] ~~More levels~~
 - [x] Tweak movement (maybe nerf everything? the original game is much slower)
 - [x] Rotate dish towards player when in range, spin/idle otherwise
 - [x] Tweak scoring formula
