@@ -37,5 +37,6 @@
 - [x] Crash
 - [x] Thrust
 - [x] No signal warning
+- [ ] Swap no signal warning to beeping when in range instead?
 - [ ] Landed
 - [ ] Music
